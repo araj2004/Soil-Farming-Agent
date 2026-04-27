@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    #msg {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #333;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="navbar">
+  🔐 Admin Panel
+  <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<div id="msg"></div>
+
+<div class="container">
+
+  <!-- ADD SOIL -->
+  <div class="card">
+    <h3>🌱 Add Soil Data</h3>
+
+    <input id="soilType" placeholder="Enter Soil Type"><br>
+    <input id="crops" placeholder="Enter Crops"><br>
+
+    <button onclick="addSoil()">Add Soil</button>
+  </div>
+
+  <!-- ADD DISTRIBUTOR -->
+  <div class="card">
+    <h3>🚜 Add Distributor</h3>
+
+    <input id="name" placeholder="Distributor Name"><br>
+    <input id="location" placeholder="Location"><br>
+
+    <button onclick="addDistributor()">Add Distributor</button>
+  </div>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

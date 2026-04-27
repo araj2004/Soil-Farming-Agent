@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Soil Farming Dashboard</title>
+
+  <!-- Connect CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Message box styling upgrade */
+    #msg {
+      position: fixed;
+      top: 70px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #333;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      display: none;
+      z-index: 1000;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<div class="navbar">
+  🌱 Soil Farming Dashboard
+  <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<!-- ================= MESSAGE BOX ================= -->
+<div id="msg"></div>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="container">
+
+  <!-- SOIL CARD -->
+  <div class="card">
+    <h3>🌾 Soil Details</h3>
+    <button onclick="getSoil()">View Soil</button>
+    <div id="soilData"></div>
+  </div>
+
+  <!-- DISTRIBUTOR CARD -->
+  <div class="card">
+    <h3>🚜 Distributors</h3>
+    <button onclick="getDistributor()">View Distributor</button>
+    <div id="distributorData"></div>
+  </div>
+
+</div>
+
+<!--  FOOTER  -->
+<footer>
+  © 2026 Soil Farming System | Made by Aditya
+</footer>
+
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
